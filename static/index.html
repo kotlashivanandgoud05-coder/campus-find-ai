@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CampusFind | Campus Lost & Found</title>
+  <meta name="description" content="Find lost belongings on campus with CampusFind, an AI-powered lost and found platform.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <a href="#" class="brand">
+      <span class="brand-icon">C</span>
+      <span>Campus<span class="brand-highlight">Find</span></span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#report">Report an item</a>
+      <a href="#my-reports">My reports</a>
+    </nav>
+
+    <a href="#report" class="nav-button">Report an item</a>
+  </header>
+
+  <main id="main">
+
+    <div id="status" class="status" role="status"
+         aria-live="polite" aria-atomic="true"></div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+        <span class="eyebrow">
+          <span class="live-dot"></span>
+          AI-POWERED CAMPUS LOST & FOUND
+        </span>
+
+        <h1>
+          Lost something?
+          <span>Let's find it.</span>
+        </h1>
+
+        <p>
+          Your campus community is here to help.
+          Report lost belongings, discover found items,
+          and reconnect with what matters.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#report" class="primary-button">Report an item →</a>
+          <a href="#how-it-works" class="secondary-button">How it works</a>
+        </div>
+
+        <div class="hero-note">
+          <span>✓</span> Smart AI matching
+          <span>✓</span> Secure ownership verification
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-card visual-main">
+          <div class="visual-top">
+            <span class="visual-icon">🔎</span>
+            <span class="match-label">SMART MATCHING</span>
+          </div>
+          <h3>We'll help you find it.</h3>
+          <p>AI compares descriptions, locations and item details.</p>
+
+          <div class="visual-progress">
+            <span></span>
+          </div>
+
+          <div class="visual-bottom">
+            <span>Finding possible matches</span>
+            <strong>AI</strong>
+          </div>
+        </div>
+
+        <div class="floating-card floating-one">
+          <span class="floating-icon">✓</span>
+          <div>
+            <strong>Secure verification</strong>
+            <small>Owner confirmed</small>
+          </div>
+        </div>
+
+        <div class="floating-card floating-two">
+          <span class="floating-icon">↗</span>
+          <div>
+            <strong>Campus community</strong>
+            <small>Helping each other</small>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- FEATURES -->
+    <section class="feature-strip">
+      <div>
+        <span class="feature-icon">⌕</span>
+        <div>
+          <strong>Smart discovery</strong>
+          <small>AI-powered item matching</small>
+        </div>
+      </div>
+
+      <div>
+        <span class="feature-icon">♧</span>
+        <div>
+          <strong>Safe & secure</strong>
+          <small>Ownership verification</small>
+        </div>
+      </div>
+
+      <div>
+        <span class="feature-icon">♡</span>
+        <div>
+          <strong>Community driven</strong>
+          <small>Students helping students</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section how-section" id="how-it-works">
+
+      <div class="section-heading">
+        <span class="eyebrow">SIMPLE PROCESS</span>
+        <h2>Lost today. Found tomorrow.</h2>
+        <p>Getting your belongings back is easier than ever.</p>
+      </div>
+
+      <div class="steps-grid">
+
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <div class="step-icon">📝</div>
+          <h3>Report an item</h3>
+          <p>Tell us what you lost or found and where it happened.</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <div class="step-icon">🤖</div>
+          <h3>AI finds matches</h3>
+          <p>Our intelligent agents compare reports to find possible matches.</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <div class="step-icon">🔐</div>
+          <h3>Verify ownership</h3>
+          <p>Answer private questions to prove that the item belongs to you.</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-number">04</span>
+          <div class="step-icon">🎉</div>
+          <h3>Get it back</h3>
+          <p>Receive handover instructions and reconnect with your belongings.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- REPORT ITEM -->
+
+<!-- BROWSE FOUND ITEMS -->
+<section class="section browse-section" id="browse">
+
+  <div class="section-heading">
+    <span class="eyebrow">CAMPUS LOST & FOUND</span>
+    <h2>Recently found items</h2>
+    <p>Explore items found by your campus community. Something yours?</p>
+  </div>
+
+  <div class="browse-toolbar">
+    <div class="browse-search">
+      <span>⌕</span>
+      <input
+        type="search"
+        id="browse-search"
+        placeholder="Search for an item..."
+        aria-label="Search found items"
+      >
+    </div>
+
+    <select id="category-filter" aria-label="Filter by category">
+      <option value="all">All categories</option>
+      <option value="phone">Phones</option>
+      <option value="bottle">Bottles</option>
+      <option value="bag">Bags</option>
+      <option value="wallet">Wallets</option>
+      <option value="keys">Keys</option>
+      <option value="other">Other</option>
+    </select>
+  </div>
+
+  <div id="browse-items" class="browse-grid" aria-live="polite">
+    <p class="hint">Loading found items...</p>
+  </div>
+
+  <p id="browse-empty" class="hint" hidden>
+    No items found. Try another search.
+  </p>
+
+  <div class="browse-footer">
+    <a href="#report" class="secondary-button">
+      Lost something? Report it →
+    </a>
+  </div>
+
+</section>
+
+    <section class="section report-section" id="report">
+
+      <div class="section-heading">
+        <span class="eyebrow">GET STARTED</span>
+        <h2>Let's get your item back.</h2>
+        <p>Submit a report with a few details. We'll take it from there.</p>
+      </div>
+
+      <div class="report-layout">
+
+        <div class="report-intro">
+          <span class="report-illustration">📦</span>
+          <h3>Every lost item deserves a second chance.</h3>
+          <p>
+            Whether you lost something or found something
+            that belongs to someone else, you're in the right place.
+          </p>
+
+          <div class="privacy-note">
+            <strong>🔒 Your privacy matters</strong>
+            <p>Your contact details are only shared after ownership is verified.</p>
+          </div>
+        </div>
+
+        <div class="report-panel">
+          <h3>Report an item</h3>
+          <p class="panel-subtitle">Fill in the details below.</p>
+
+          <form id="report-form" novalidate>
+
+            <fieldset>
+              <legend>I want to report a...</legend>
+
+              <label class="inline">
+                <input type="radio" name="kind" value="lost" checked>
+                Lost item
+              </label>
+
+              <label class="inline">
+                <input type="radio" name="kind" value="found">
+                Found item
+              </label>
+            </fieldset>
+
+            <label for="description">Item description <span class="req">*</span></label>
+            <textarea id="description" name="description" rows="3"
+              maxlength="1000" required
+              placeholder="Describe the item, its colour, brand and appearance..."
+              aria-describedby="description-hint"></textarea>
+
+            <p id="description-hint" class="hint">
+              Example: Black iPhone with a cracked screen.
+            </p>
+
+            <label for="location">Where did it happen? <span class="req">*</span></label>
+            <input id="location" name="location" type="text"
+              maxlength="200" required
+              placeholder="e.g. College library, second floor">
+
+            <label for="time">When did it happen? <span class="req">*</span></label>
+            <input id="time" name="time" type="datetime-local" required>
+
+            <label for="contact">Your email or phone <span class="req">*</span></label>
+            <input id="contact" name="contact" type="text"
+              maxlength="200" required autocomplete="email"
+              placeholder="Enter your contact details"
+              aria-describedby="contact-hint">
+
+            <p id="contact-hint" class="hint">
+              Only shared after ownership is verified.
+            </p>
+
+            <div id="hidden-wrap" hidden>
+              <label for="hidden_details">
+                Private ownership details <span class="req">*</span>
+              </label>
+
+              <textarea id="hidden_details" name="hidden_details"
+                rows="3" maxlength="600"
+                placeholder="Enter details only the owner would know..."></textarea>
+
+              <p id="hidden-hint" class="hint">
+                These details are kept private and used for ownership verification.
+              </p>
+            </div>
+
+            <label for="image">Upload an item photo (optional)</label>
+            <input id="image" name="image" type="file"
+              accept="image/jpeg,image/png,image/webp"
+              aria-describedby="image-hint">
+
+            <p id="image-hint" class="hint">
+              JPEG, PNG or WebP. Maximum size 2 MB.
+            </p>
+
+            <p id="form-error" class="error" role="alert"></p>
+
+            <button type="submit" class="primary-button submit-button">
+              Submit report →
+            </button>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- MY REPORTS -->
+    <section class="section reports-section" id="my-reports">
+
+      <div class="section-heading">
+        <span class="eyebrow">TRACK YOUR ITEM</span>
+        <h2>Your reports, all in one place.</h2>
+        <p>Use your report number and private access code to view updates.</p>
+      </div>
+
+      <div class="tracking-panel">
+
+        <div class="tracking-intro">
+          <span class="tracking-icon">📋</span>
+          <h3>Track your report</h3>
+          <p>Check possible matches, notifications and ownership status.</p>
+        </div>
+
+        <form id="check-form" novalidate>
+
+          <label for="report-id">Report number</label>
+          <input id="report-id" type="text"
+            inputmode="numeric" autocomplete="off"
+            placeholder="Enter your report number">
+
+          <label for="report-token">Access code</label>
+          <input id="report-token" type="password"
+            autocomplete="off" spellcheck="false"
+            placeholder="Enter your private access code">
+
+          <button type="submit" class="primary-button">
+            Check my matches →
+          </button>
+        </form>
+
+        <div id="saved" class="hint"></div>
+
+        <div class="results-area">
+
+          <div class="result-heading">
+            <span class="result-icon">🔔</span>
+            <h3>Notifications</h3>
+          </div>
+
+          <ul id="notifications" aria-label="Notifications">
+            <li class="hint">None yet.</li>
+          </ul>
+
+          <div class="result-heading">
+            <span class="result-icon">🎯</span>
+            <h3>Possible matches</h3>
+          </div>
+
+          <div id="matches">
+            <p class="hint">
+              Submit a report or enter your report number and access code.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <span class="eyebrow">BE PART OF THE SOLUTION</span>
+      <h2>Help someone find what they lost.</h2>
+      <p>A small report can make a big difference to someone on campus.</p>
+      <a href="#report" class="cta-button">Report an item →</a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="brand footer-brand">
+      <span class="brand-icon">C</span>
+      <span>Campus<span class="brand-highlight">Find</span></span>
+    </a>
+
+    <p>Making campus a better place, one found item at a time.</p>
+    <p class="copyright">© 2026 CampusFind. All rights reserved.</p>
+    <p class="security-note">Never share your private access code.</p>
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

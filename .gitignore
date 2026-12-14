@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+lostfound.db
+uploads/
+*.log
+.DS_Store
